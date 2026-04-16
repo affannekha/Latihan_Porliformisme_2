@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Latihan_Porliformisme_2", "Latihan_Porliformisme_2\Latihan_Porliformisme_2.csproj", "{A9771586-A4AF-417C-8118-53028425E5C3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A9771586-A4AF-417C-8118-53028425E5C3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A9771586-A4AF-417C-8118-53028425E5C3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A9771586-A4AF-417C-8118-53028425E5C3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A9771586-A4AF-417C-8118-53028425E5C3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3B27E071-BFBD-41B8-B41B-1F0BD0C43070}
+	EndGlobalSection
+EndGlobal
